@@ -1,0 +1,612 @@
+fileFormatVersion: 2
+guid: 9d9fc4414e669fc45b15aff058d46d04
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Firing
+      takeName: mixamo.com
+      internalID: -203655887218126122
+      firstFrame: 0
+      lastFrame: 98
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: ArtStore3D_Hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftUpLeg
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightUpLeg
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftLeg
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightLeg
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftFoot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightFoot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_Spine1
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftShoulder
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightShoulder
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftForeArm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightForeArm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftHand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightHand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftToeBase
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightToeBase
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftHandMiddle1
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftHandMiddle2
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftHandMiddle3
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftHandThumb1
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftHandThumb2
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_LeftHandThumb3
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightHandMiddle1
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightHandMiddle2
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightHandMiddle3
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightHandThumb1
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightHandThumb2
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_RightHandThumb3
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ArtStore3D_Spine2
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: Firing Rifle(Clone)
+      parentName: 
+      position: {x: 0.02751733, y: -0.05570259, z: 0.17750245}
+      rotation: {x: -0.09157829, y: 0.28041378, z: -0.0121628875, w: 0.95542324}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_Hips
+      parentName: Firing Rifle(Clone)
+      position: {x: -0.004544407, y: 1.0598763, z: 0.010244325}
+      rotation: {x: -0.027664557, y: -0.3341689, z: 0.00898342, w: 0.9420643}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftUpLeg
+      parentName: ArtStore3D_Hips
+      position: {x: -0.089099996, y: -0.062699996, z: 0}
+      rotation: {x: -0.089339375, y: -0.37284294, z: -0.017925534, w: 0.9234096}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftLeg
+      parentName: ArtStore3D_LeftUpLeg
+      position: {x: -0.059043996, y: -0.444885, z: -0.025888}
+      rotation: {x: 0.31449538, y: 0.14671138, z: -0.08662175, w: 0.93384427}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftFoot
+      parentName: ArtStore3D_LeftLeg
+      position: {x: -0.053548, y: -0.402127, z: -0.03292}
+      rotation: {x: 0.29366285, y: 0.4072718, z: -0.29877293, w: 0.81155807}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftToeBase
+      parentName: ArtStore3D_LeftFoot
+      position: {x: -0.034640998, y: -0.064563, z: 0.12404999}
+      rotation: {x: 0, y: -0.05102348, z: -0, w: 0.99869746}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightUpLeg
+      parentName: ArtStore3D_Hips
+      position: {x: 0.089099996, y: -0.062699996, z: 0}
+      rotation: {x: -0.005033923, y: -0.0038826014, z: 0.68743896, w: 0.7262144}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightLeg
+      parentName: ArtStore3D_RightUpLeg
+      position: {x: -0.449533, y: 0, z: 0}
+      rotation: {x: 0.014547471, y: -0.33381462, z: 0.06035489, w: 0.94059205}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightFoot
+      parentName: ArtStore3D_RightLeg
+      position: {x: -0.40701, y: 0, z: 0}
+      rotation: {x: -0.05583415, y: 0.67492425, z: 0.24209532, w: 0.6948019}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightToeBase
+      parentName: ArtStore3D_RightFoot
+      position: {x: -0.144072, y: 0, z: 0}
+      rotation: {x: -0.42534894, y: 0.25452435, z: 0.7453013, w: -0.4458942}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_Spine
+      parentName: ArtStore3D_Hips
+      position: {x: -0, y: 0.07, z: 0}
+      rotation: {x: 0.050076846, y: 0.11384877, z: -0.7272191, w: 0.6750431}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_Spine1
+      parentName: ArtStore3D_Spine
+      position: {x: -0.13062899, y: 0, z: 0}
+      rotation: {x: -0.020563057, y: 0.01752928, z: -0.006853729, w: 0.9996114}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_Spine2
+      parentName: ArtStore3D_Spine1
+      position: {x: -0.13062899, y: 0, z: 0}
+      rotation: {x: -0.015630137, y: 0.021926085, z: 0.23791996, w: 0.97091144}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftShoulder
+      parentName: ArtStore3D_Spine2
+      position: {x: -0.14734499, y: 0, z: 0}
+      rotation: {x: -0.049094602, y: 0.08974258, z: 0.5232786, w: 0.8459997}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftArm
+      parentName: ArtStore3D_LeftShoulder
+      position: {x: -0.107073, y: 0, z: 0}
+      rotation: {x: -0.39504874, y: -0.11145816, z: -0.04072565, w: 0.9109638}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftForeArm
+      parentName: ArtStore3D_LeftArm
+      position: {x: -0.320997, y: 0, z: 0}
+      rotation: {x: -0.008471758, y: 0.011704431, z: -0.015469735, w: 0.99977595}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftHand
+      parentName: ArtStore3D_LeftForeArm
+      position: {x: -0.27094498, y: 0, z: 0}
+      rotation: {x: 0.9219015, y: -0.3345621, z: 0.14853443, w: -0.12689905}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftHandThumb1
+      parentName: ArtStore3D_LeftHand
+      position: {x: -0.049827, y: 0, z: 0}
+      rotation: {x: -0.2570505, y: -0.027253985, z: -0.31934178, w: 0.91170347}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftHandThumb2
+      parentName: ArtStore3D_LeftHandThumb1
+      position: {x: -0.026647998, y: 0, z: 0}
+      rotation: {x: 0.4641981, y: -0.034916583, z: -0.020306645, w: 0.88481}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftHandThumb3
+      parentName: ArtStore3D_LeftHandThumb2
+      position: {x: -0.025431, y: 0, z: 0}
+      rotation: {x: 0.013152388, y: 0.037217196, z: 0.011524885, w: 0.99915427}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftHandThumb4
+      parentName: ArtStore3D_LeftHandThumb3
+      position: {x: -0.026666999, y: 0, z: 0}
+      rotation: {x: -0.40948966, y: 0.27369955, z: 0.72354907, w: -0.48361507}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftHandMiddle1
+      parentName: ArtStore3D_LeftHand
+      position: {x: -0.054664, y: 0.052555, z: -0.017939}
+      rotation: {x: 0.14916858, y: -0.21704344, z: -0.28401518, w: 0.9219416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftHandMiddle2
+      parentName: ArtStore3D_LeftHandMiddle1
+      position: {x: -0.048632998, y: 0, z: 0}
+      rotation: {x: -0.00000031292427, y: -0.004410519, z: 0.014537135, w: 0.99988467}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftHandMiddle3
+      parentName: ArtStore3D_LeftHandMiddle2
+      position: {x: -0.027652, y: 0, z: 0}
+      rotation: {x: 0.00000011627222, y: -0.010379451, z: 0.034196693, w: 0.9993613}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_LeftHandMiddle4
+      parentName: ArtStore3D_LeftHandMiddle3
+      position: {x: -0.020056, y: 0, z: 0}
+      rotation: {x: 0.08572555, y: -0.089288674, z: -0.6890498, w: 0.7140652}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightShoulder
+      parentName: ArtStore3D_Spine2
+      position: {x: -0.080833994, y: 0.12319199, z: 0}
+      rotation: {x: 0.03692287, y: 0.027557472, z: -0.86183417, w: 0.5050932}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightArm
+      parentName: ArtStore3D_RightShoulder
+      position: {x: -0.107073, y: 0, z: 0}
+      rotation: {x: 0.054781824, y: -0.007005238, z: 0.020121029, w: 0.99827105}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightForeArm
+      parentName: ArtStore3D_RightArm
+      position: {x: -0.320997, y: 0, z: 0}
+      rotation: {x: 0.00392656, y: -0.0048204167, z: 0.003939906, w: 0.9999729}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightHand
+      parentName: ArtStore3D_RightForeArm
+      position: {x: -0.27094498, y: 0, z: 0}
+      rotation: {x: 0.6204281, y: 0.06383045, z: -0.003302343, w: 0.78165454}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightHandThumb1
+      parentName: ArtStore3D_RightHand
+      position: {x: -0.049827, y: 0, z: 0}
+      rotation: {x: 0.25107226, y: -0.05326726, z: 0.32733148, w: 0.9093841}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightHandThumb2
+      parentName: ArtStore3D_RightHandThumb1
+      position: {x: -0.026647998, y: 0, z: 0}
+      rotation: {x: -0.48580524, y: -0.010583221, z: 0.029534496, w: 0.8735038}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightHandThumb3
+      parentName: ArtStore3D_RightHandThumb2
+      position: {x: -0.025431, y: 0, z: 0}
+      rotation: {x: -0.020929545, y: -0.009507752, z: 0.015289299, w: 0.9996188}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightHandThumb4
+      parentName: ArtStore3D_RightHandThumb3
+      position: {x: -0.026666999, y: 0, z: 0}
+      rotation: {x: 0.27369955, y: -0.40948966, z: -0.48361507, w: 0.72354907}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightHandMiddle1
+      parentName: ArtStore3D_RightHand
+      position: {x: -0.054664, y: -0.052555, z: -0.017939}
+      rotation: {x: -0.16579781, y: -0.22668302, z: 0.28175205, w: 0.91746485}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightHandMiddle2
+      parentName: ArtStore3D_RightHandMiddle1
+      position: {x: -0.048632998, y: 0, z: 0}
+      rotation: {x: -0.00000062584877, y: 0.0000010579824, z: -0.0000043287873, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightHandMiddle3
+      parentName: ArtStore3D_RightHandMiddle2
+      position: {x: -0.027652, y: 0, z: 0}
+      rotation: {x: 0.00000022598178, y: -0.009558058, z: -0.034013823, w: 0.99937564}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_RightHandMiddle4
+      parentName: ArtStore3D_RightHandMiddle3
+      position: {x: -0.020056, y: 0, z: 0}
+      rotation: {x: -0.03629057, y: -0.20428395, z: -0.71871984, w: 0.66362107}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_Neck
+      parentName: ArtStore3D_Spine2
+      position: {x: -0.114946, y: 0.062059, z: 0}
+      rotation: {x: 0.14456686, y: 0.073875844, z: -0.20065059, w: 0.9661171}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ArtStore3D_Head
+      parentName: ArtStore3D_Neck
+      position: {x: -0.119940005, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
